@@ -1,0 +1,186 @@
+{
+  "version": "1.0",
+  "execution_mode": "simulation_only",
+  "workflows": [
+    {
+      "id": "WF-001",
+      "name": "Daily ledger reconciliation",
+      "domain": "Operations",
+      "description": "Compare ledger entries and highlight unmatched records.",
+      "steps": [
+        "Load batch",
+        "Match debit and credit entries",
+        "Flag unmatched records",
+        "Prepare reconciliation summary"
+      ],
+      "approval": "Operations manager",
+      "requires_human_review": true,
+      "external_side_effects": false
+    },
+    {
+      "id": "WF-002",
+      "name": "Fraud alert triage",
+      "domain": "Risk",
+      "description": "Prioritise high-risk transactions for analyst review.",
+      "steps": [
+        "Read candidate alerts",
+        "Apply demo priority rules",
+        "Create analyst review queue",
+        "Record rationale"
+      ],
+      "approval": "Fraud analyst",
+      "requires_human_review": true,
+      "external_side_effects": false
+    },
+    {
+      "id": "WF-003",
+      "name": "AML pattern review",
+      "domain": "Compliance",
+      "description": "Group unusual activity signals into review cases.",
+      "steps": [
+        "Group unusual activity indicators",
+        "Attach contextual metadata",
+        "Create compliance review case",
+        "Require qualified review"
+      ],
+      "approval": "Compliance officer",
+      "requires_human_review": true,
+      "external_side_effects": false
+    },
+    {
+      "id": "WF-004",
+      "name": "Loan portfolio watch",
+      "domain": "Credit",
+      "description": "Identify applications with elevated risk indicators.",
+      "steps": [
+        "Inspect approved feature summary",
+        "Identify elevated risk indicators",
+        "Prepare portfolio watchlist",
+        "Human review required"
+      ],
+      "approval": "Credit risk officer",
+      "requires_human_review": true,
+      "external_side_effects": false
+    },
+    {
+      "id": "WF-005",
+      "name": "Customer retention watch",
+      "domain": "Customer",
+      "description": "Create a watchlist from customer engagement signals.",
+      "steps": [
+        "Summarise engagement signals",
+        "Segment demo customers",
+        "Prepare retention watchlist",
+        "Human review required"
+      ],
+      "approval": "Relationship manager",
+      "requires_human_review": true,
+      "external_side_effects": false
+    },
+    {
+      "id": "WF-006",
+      "name": "Cash demand forecast",
+      "domain": "Treasury",
+      "description": "Summarise historical cash demand for planning.",
+      "steps": [
+        "Aggregate historical cash usage",
+        "Calculate illustrative trend",
+        "Prepare cash planning summary",
+        "Treasury review required"
+      ],
+      "approval": "Treasury analyst",
+      "requires_human_review": true,
+      "external_side_effects": false
+    },
+    {
+      "id": "WF-007",
+      "name": "Data quality monitor",
+      "domain": "Data",
+      "description": "Check missing values, duplicates and schema issues.",
+      "steps": [
+        "Check missing values",
+        "Check duplicate rows",
+        "Inspect type consistency",
+        "Export quality report"
+      ],
+      "approval": "Data steward",
+      "requires_human_review": true,
+      "external_side_effects": false
+    },
+    {
+      "id": "WF-008",
+      "name": "Executive report pack",
+      "domain": "Reporting",
+      "description": "Compile KPIs, run history and dataset profile.",
+      "steps": [
+        "Collect approved KPIs",
+        "Attach dataset profile",
+        "Summarise workflow outcomes",
+        "Export management report"
+      ],
+      "approval": "Project administrator",
+      "requires_human_review": true,
+      "external_side_effects": false
+    },
+    {
+      "id": "WF-009",
+      "name": "Model drift watch",
+      "domain": "Model",
+      "description": "Compare current feature distributions with baseline.",
+      "steps": [
+        "Compare feature distributions",
+        "Calculate drift indicator",
+        "Create monitoring alert",
+        "Model owner review"
+      ],
+      "approval": "Model owner",
+      "requires_human_review": true,
+      "external_side_effects": false
+    },
+    {
+      "id": "WF-010",
+      "name": "Complaint routing",
+      "domain": "Service",
+      "description": "Classify demo service requests for routing.",
+      "steps": [
+        "Classify demo request",
+        "Select service queue",
+        "Prepare draft response",
+        "Agent approval required"
+      ],
+      "approval": "Service supervisor",
+      "requires_human_review": true,
+      "external_side_effects": false
+    },
+    {
+      "id": "WF-011",
+      "name": "Access review reminder",
+      "domain": "Governance",
+      "description": "Create a reminder for periodic access review.",
+      "steps": [
+        "Read demo role register",
+        "Identify review due dates",
+        "Create reminder record",
+        "Access owner review"
+      ],
+      "approval": "System administrator",
+      "requires_human_review": true,
+      "external_side_effects": false
+    },
+    {
+      "id": "WF-012",
+      "name": "Payment exception queue",
+      "domain": "Payments",
+      "description": "Group failed or pending payment simulations.",
+      "steps": [
+        "Inspect pending and failed examples",
+        "Group exception types",
+        "Create operations queue",
+        "Operations approval required"
+      ],
+      "approval": "Payments supervisor",
+      "requires_human_review": true,
+      "external_side_effects": false
+    }
+  ]
+}

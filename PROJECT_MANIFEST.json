@@ -1,0 +1,20 @@
+{
+  "project": "IntelliBank AI Enterprise \u2014 University FYP Edition",
+  "version": "2.0.0",
+  "scope": "Academic simulation; no live banking integration",
+  "modules": [
+    "executive dashboard",
+    "simulated banking operations",
+    "transaction explorer",
+    "customer intelligence",
+    "credit risk sandbox",
+    "fraud and AML case review",
+    "dataset profiling",
+    "AI agent network",
+    "automation studio",
+    "reports and audit",
+    "AI chatbot integration"
+  ],
+  "workflow_count": 12,
+  "agent_count": 8
+}
